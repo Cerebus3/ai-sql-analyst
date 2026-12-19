@@ -1,0 +1,4 @@
+.streamlit/
+uploads/
+*.csv
+__pycache__/
